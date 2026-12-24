@@ -1,0 +1,4 @@
+branch_id,ifsc_code,branch_name,city,region_zone,branch_manager_id,branch_tier,contact_phone,is_active,updated_at
+BR001,HDFC0001021,ELECTRONIC_CITY Main,BNG,EAST,EMP253,Metro,030-03250421,true,2026-03-4 09:00:00
+BR002,HDFC0002045,mysore_ROAD West Link,BANGLORE,West,EMP209,Metro,022-26314002,true,2026-04-30 09:00:00
+BR004,HDFC0003095,jayanagar 100ft Rd,Bengaluru,South,EMP011,Urban,090-24214800,true,2026-09-09 11:04:25
